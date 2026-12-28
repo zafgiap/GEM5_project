@@ -1,0 +1,7 @@
+*.bib
+*.dot
+*.pdf
+*.svg
+*.ini
+*.json
+fs/
