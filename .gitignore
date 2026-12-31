@@ -1,7 +1,7 @@
+# Unwanted GEM5 run-time simulation files
+
 *.bib
 *.dot
 *.pdf
 *.svg
-*.ini
-*.json
 fs/
