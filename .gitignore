@@ -1,7 +1,13 @@
 # Unwanted GEM5 run-time simulation files
-
 *.bib
 *.dot
 *.pdf
 *.svg
+.complete
 fs/
+
+# venv
+.venv
+
+# live script logs
+run.log
